@@ -44,7 +44,7 @@ Cả ba dùng chung người dùng, tình huống (còn 2 tiếng trước hạn
 | Thành viên | Mã học viên | Option phụ trách | Đóng góp (tự viết) |
 |---|---|---|---|
 | Phạm Minh Tâm | 2A202604097 | [cần điền] | [cần điền] |
-| Chu Văn Nhật | 2A202603848 | [cần điền] | [cần điền] |
+| Chu Văn Nhật | 2A202603848 | A, B | Cùng Tâm chốt giả thuyết và 3 Option A / B / C; trực tiếp dẫn dắt kiểm thử trọn bộ A → B → C với P1 và hoàn thiện phiếu `prototype-feedback-2A202603848.md`. |
 
 ## 5. Dữ liệu kiểm thử & bài học
 
@@ -61,7 +61,7 @@ Cả ba dùng chung người dùng, tình huống (còn 2 tiếng trước hạn
 **Bài học (từng thành viên tự viết):**
 
 - Phạm Minh Tâm: [cần điền]
-- Chu Văn Nhật: [cần điền]
+- Chu Văn Nhật: Quan sát người làm khác với dự đoán, và khi sửa bài xong cần có phản hồi lại.
 
 ## 6. AI Support Log
 
