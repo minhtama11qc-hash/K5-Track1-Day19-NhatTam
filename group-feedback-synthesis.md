@@ -1,12 +1,12 @@
 # Group Feedback Synthesis · Nhóm NhatTam
 
-| Nội dung | Feedback 1 (Tester: ) | Feedback 2 (Tester: ) | Feedback 3 (Tester: ) | Pattern / Điểm đối lập |
-|---|---|---|---|---|
-| First Action | | | | |
-| Major Breakdown | | | | |
-| Control Taken | | | | |
-| Selected Option | Option ___ | Option ___ | Option ___ | |
-| Key Trade-off | | | | |
+| Nội dung | Feedback 1 (Tester: ) | Feedback 2 (Tester: ) | Pattern / Điểm đối lập |
+|---|---|---|---|
+| First Action | | | |
+| Major Breakdown | | | |
+| Control Taken | | | |
+| Selected Option | Option ___ | Option ___ | |
+| Key Trade-off | | | |
 
 ## Pattern
 

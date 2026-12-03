@@ -1,15 +1,14 @@
 # Lab Ngày 19 — Phỏng vấn nguyên mẫu · FORM ĐIỀN 6 CHẶNG
 
-> AI20K K5 · Track 1 · Ngày 19 · Tổng 240 phút trên lớp · Nhóm 3 người · Nộp bằng repo nhóm `K5-Track1-Day19-TênNhóm`
+> AI20K K5 · Track 1 · Ngày 19 · Tổng 240 phút trên lớp · Nhóm 2 người · Nộp bằng repo nhóm `K5-Track1-Day19-TênNhóm`
 > Hạn nộp: **23:59 ngày 3/12**
 
 **Tên nhóm:** ____________________  **Case nghiên cứu (giữ từ ngày 17):** ____________________
 
 | Thành viên | Mã học viên | Option phụ trách | Tester (người đã phỏng vấn ở ngày 17) |
 |---|---|---|---|
-| TV1 | | A | |
-| TV2 | | B | |
-| TV3 | | C | |
+| TV1: Phạm Minh Tâm | 2A202604097 | A, cùng làm C | |
+| TV2: Chu Văn Nhật | 2A202603848 | B, cùng làm C | |
 
 ### Checklist tài liệu đầu vào từ ngày 17 (mở sẵn trước Chặng 1)
 - [ ] Insight Summary ngày 17 (1–3 insight + bằng chứng nguyên văn + kết luận + ẩn số còn lại)
@@ -139,9 +138,9 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 | Mốc | Ai làm | Việc | Xong |
 |---|---|---|---|
 | 0–10' | Cả nhóm | Chốt màn hình bối cảnh chung, data fixture, nhiệm vụ chung | [ ] |
-| 10–55' | Cá nhân | TV1 dựng A · TV2 dựng B · TV3 dựng C (dùng chung linh kiện & dữ liệu) | [ ] |
+| 10–55' | Cá nhân, cùng làm C | TV1 dựng A · TV2 dựng B · cả hai dựng C (dùng chung linh kiện & dữ liệu) | [ ] |
 | 55–65' | Cá nhân | Thêm Edit, Undo, Evidence, cảnh báo độ bất định | [ ] |
-| 65–75' | Kiểm tra chéo | TV1 thử B/C · TV2 thử A/C · TV3 thử A/B | [ ] |
+| 65–75' | Kiểm tra chéo | TV1 thử B · TV2 thử A · cả hai thử C | [ ] |
 | 75–80' | Cả nhóm | Chốt thứ tự luân phiên A/B/C, link công khai, nút reset | [ ] |
 
 **Definition of Test-Ready**
@@ -168,9 +167,9 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 
 ## CHẶNG 5 — Chuẩn bị kịch bản thử nghiệm · 15 phút
 
-- **Relevant Context Question** (≤ 2 phút đầu): "Gần đây bạn có từng gặp khó khăn khi ____________________ không?"
-- **Outcome Task** (nói đích đến, không chỉ nút): "Trong tình huống này, bạn hãy thử sử dụng từng phương án thiết kế để ____________________"
-- **Thứ tự luân phiên A/B/C:** Tester 1: ______ · Tester 2: ______ · Tester 3: ______
+- **Relevant Context Question** (≤ 2 phút đầu): "Gần đây bạn có từng gặp khó khăn khi tự xem bài của mình đã đạt rubric chưa trước lúc nộp không?"
+- **Outcome Task** (nói đích đến, không chỉ nút): "Trong tình huống này, bạn hãy thử sử dụng từng phương án thiết kế để tìm chỗ bài chưa đạt, sửa những chỗ bạn thấy cần, rồi quyết định có nộp hay không."
+- **Thứ tự luân phiên A/B/C:** Tester 1: A → B → C · Tester 2: C → B → A
 
 **7 hành vi quan sát:** First Action · Hesitation (> 3 giây) · Evidence Read/Ignored · Misunderstanding · Help Needed · Correction/Recovery · Selected Option & Trade-offs
 
@@ -183,7 +182,7 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 
 ---
 
-## CHẶNG 6 — Test với 3 người dùng & chốt Next Change · 80 phút (test 60' + tổng hợp 20')
+## CHẶNG 6 — Test với 2 người dùng & chốt Next Change · 60 phút (test 40' + tổng hợp 20')
 
 **Timeline 1 phiên (20 phút):** 0–2' chào & câu hỏi bối cảnh · 2–14' thử A/B/C (4'/option) · 14–18' phỏng vấn so sánh · 18–20' hoàn thiện Feedback Note
 
@@ -216,25 +215,25 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 
 ### Group Feedback Synthesis · 20 phút (→ `group-feedback-synthesis.md`)
 
-| Nội dung | Feedback 1 (Tester TV1) | Feedback 2 (Tester TV2) | Feedback 3 (Tester TV3) | Pattern / Điểm đối lập |
-|---|---|---|---|---|
-| First Action | | | | |
-| Major Breakdown | | | | |
-| Control Taken | | | | |
-| Selected Option | Option ___ | Option ___ | Option ___ | |
-| Key Trade-off | | | | |
+| Nội dung | Feedback 1 (Tester TV1) | Feedback 2 (Tester TV2) | Pattern / Điểm đối lập |
+|---|---|---|---|
+| First Action | | | |
+| Major Breakdown | | | |
+| Control Taken | | | |
+| Selected Option | Option ___ | Option ___ | |
+| Key Trade-off | | | |
 
 - **Đúng MỘT Next Change nhóm chốt cho vòng sau:** ____________________
-- **Dữ kiện cụ thể từ 3 phiên dẫn đến quyết định này:** ____________________
-- **Still Unproven sau 3 phiên:** ____________________
+- **Dữ kiện cụ thể từ 2 phiên dẫn đến quyết định này:** ____________________
+- **Still Unproven sau 2 phiên:** ____________________
 
 **🚪 GATE 5 — Learning, Not Praise**
-- [ ] 3 Feedback Notes độc lập
-- [ ] Chỉ ra quy luật lặp lại hoặc mâu thuẫn giữa 3 người
+- [ ] 2 Feedback Notes độc lập (mỗi thành viên 1 bản)
+- [ ] Chỉ ra quy luật lặp lại hoặc mâu thuẫn giữa 2 người
 - [ ] Chốt 1 Next Change cụ thể
 - [ ] Nêu 1 ẩn số Still Unproven
 
-🚩 Tránh: chỉ đếm phiếu "3 người chọn B" mà không giải thích hành vi; tuyên bố giải pháp đã thành công, sẵn sàng ra thị trường.
+🚩 Tránh: chỉ đếm phiếu "2 người chọn B" mà không giải thích hành vi; tuyên bố giải pháp đã thành công, sẵn sàng ra thị trường.
 
 ---
 
