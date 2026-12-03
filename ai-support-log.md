@@ -3,5 +3,5 @@
 | Ai dùng | Công cụ | Mục đích | AI tạo ra gì | Nhóm đã sửa / bác bỏ gì |
 |---|---|---|---|---|
 | [cần điền] | Claude Code | Dựng micro-prototype A/B/C | Bản đầu của `prototype/index.html`, phản hồi AI soạn sẵn cho B và C | [cần điền] |
-| [cần điền] | Claude Code | Chuẩn bị bộ file nộp | Ghép `three-option-design-sheet.md` từ form của nhóm; tạo khung các file còn lại, không tạo dữ liệu tester | [cần điền] |
+| [cần điền] | Claude Code | Chuẩn bị bộ file nộp | Ghép `three-option-design-sheet.md` từ form của nhóm; viết lại `README.md` từ nội dung có sẵn; tạo khung các file còn lại, không tạo dữ liệu tester | [cần điền] |
 | [cần điền] | [cần điền] | [cần điền: các lần dùng AI khác] | [cần điền] | [cần điền] |

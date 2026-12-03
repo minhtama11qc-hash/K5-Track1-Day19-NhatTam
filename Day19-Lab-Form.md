@@ -23,7 +23,7 @@
 ## CHẶNG 1 — Khoá giả thuyết từ Insight Summary · 15 phút
 
 **1. Đọc lại Insight Summary (5 phút)**
-- Insight nào là điểm tựa cho prototype hôm nay? Insight 1 (README mục 4.3): có ít nhất hai tình huống khác nhau: không biết thế nào là đạt, và biết thiếu gì nhưng không kịp. Phản hồi lúc nộp chỉ có thể giúp tình huống đầu, nếu còn thời gian sửa. Prototype tập trung vào tình huống đầu. Độ mạnh: vừa phải (PV1, P1 so với PV2).
+- Insight nào là điểm tựa cho prototype hôm nay? Insight 1 (day17-insight-summary.md mục 4.3): có ít nhất hai tình huống khác nhau: không biết thế nào là đạt, và biết thiếu gì nhưng không kịp. Phản hồi lúc nộp chỉ có thể giúp tình huống đầu, nếu còn thời gian sửa. Prototype tập trung vào tình huống đầu. Độ mạnh: vừa phải (PV1, P1 so với PV2).
 - Ẩn số nào nhóm muốn buổi thử prototype trả lời? Học viên cần mức hỗ trợ nào (rubric cụ thể, AI hỏi cùng, hay AI chấm trước) để tìm đúng chỗ chưa đạt và tự sửa được?
 
 **2. Khoá Hypothesis Problem (10 phút)**
@@ -50,7 +50,7 @@
 
 **1. Mở lại Solution Parking Lot** — chỉ bổ sung hướng mới nếu các ý tưởng cũ: cùng một cơ chế; chỉ khác đồ hoạ/màu/câu chữ; thiếu hướng User-Led/No-Inference hoặc Human Escalation; hoặc không tạo được 3 phương án đối lập.
 
-Ý tưởng lấy từ Parking Lot (README mục 2.7):
+Ý tưởng lấy từ Parking Lot (day17-insight-summary.md mục 2.7):
 
 - **Option A ← #4** Checklist tự kiểm tra trước khi nộp, viết từ rubric. Điều chỉnh: mỗi tiêu chí được viết thành dấu hiệu quan sát được.
 - **Option B ← #2** "Kiểm tra nháp" trước hạn. Điều chỉnh: người tự chấm trước, AI hỏi lại và chỉ ra đoạn liên quan thay vì chỉ trả phản hồi.
