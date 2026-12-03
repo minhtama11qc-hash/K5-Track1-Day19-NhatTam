@@ -8,3 +8,4 @@
 | [cần điền] | Claude Code | Chuẩn bị kịch bản thử nghiệm (Chặng 5) | Bản nháp `interview-script.md` và phần Chặng 5 trong form | [cần điền] |
 | [cần điền] | Claude Code | Cập nhật tài liệu theo prototype hiện tại | Sửa Prototype Annotation, bảng Chặng 4, mô tả link và kịch bản | [cần điền] |
 | Chu Văn Nhật | Antigravity | Giải thích đề Lab 19, định dạng phiếu feedback và hỗ trợ thao tác Git | Sắp xếp ghi chép thực địa vào đúng bảng `prototype-feedback-2A202603848.md` (không bịa dữ liệu tester) | Tự dẫn dắt kiểm thử với P1, tự ghi chép quan sát thực tế và kiểm duyệt lại toàn bộ phiếu trước khi push |
+| Phạm Minh Tâm | Claude Code | Viết Feedback Note và tổng hợp nhóm | Sắp xếp ghi chép phiên test của Tâm; viết nháp INTERPRETED, NEXT CHANGE và `group-feedback-synthesis.md` từ hai Feedback Note | [cần điền] |
