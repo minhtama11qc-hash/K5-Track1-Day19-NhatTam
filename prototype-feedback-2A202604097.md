@@ -32,7 +32,7 @@
 3. **DECIDED — NEXT CHANGE** (đề xuất nháp, nhóm chưa chốt): Ở Option B, cho sửa đoạn ngay dưới câu hỏi của AI và hiện bản cũ cạnh bản đang sửa, để giảm thời gian sửa tay mà người dùng vẫn tự sửa. Căn cứ: tester chọn B nhưng thấy sửa tay mất thời gian.
 4. **STILL UNPROVEN** (chưa đủ dữ liệu sau 1 người thử):
    - Kết quả ở B và A có thể do nhớ gợi ý từ lượt C, vì cả ba dùng cùng một bài.
-   - Option C không cài sẵn nhận xét sai, nên chưa biết tester có phát hiện được khi AI sai không.
+   - Gợi ý Đề xuất ở C có số "10–15 phút" không có trong đề. Tester áp dụng cả 3 gợi ý và không hoàn tác; chưa rõ tester không nhận ra số này hay nhận ra mà vẫn chấp nhận.
    - Tester nói hiểu rubric hơn khi dùng B, nhưng phiên này chưa kiểm tra tester có tự áp dụng được cho bài khác không.
    - Tester muốn AI đưa ra gợi ý câu trả lời, nhưng B chỉ đặt câu hỏi và C mới viết sẵn gợi ý. Chưa rõ câu hỏi như ở B đã đủ là "gợi ý" với tester chưa.
    - Chưa rõ tester có còn chọn B khi đang vội không.
