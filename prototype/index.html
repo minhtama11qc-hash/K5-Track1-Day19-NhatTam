@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab Ngày 19 — Micro-prototype A / B / C (Nhóm NhatTam)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Bar: Option Switcher & Reset (Test-Ready Control) -->
+  <header class="topbar">
+    <div class="topbar-left">
+      <div class="brand-badge">StudyFlow</div>
+      <div class="course-title">
+        <strong>Bài tập Tuần 4: Phân tích giữ chân người dùng (Retention)</strong>
+        <span class="deadline-pill" title="Bối cảnh chung 70%">⏱ Còn 2 giờ 00 phút trước hạn nộp</span>
+      </div>
+    </div>
+
+    <div class="topbar-center" role="tablist" aria-label="Chọn phương án kiểm thử">
+      <button class="option-tab active" data-option="A" role="tab" aria-selected="true">
+        Option A
+        <span class="tab-sub">Tự kiểm tra</span>
+      </button>
+      <button class="option-tab" data-option="B" role="tab" aria-selected="false">
+        Option B
+        <span class="tab-sub">Kiểm tra cùng AI</span>
+      </button>
+      <button class="option-tab" data-option="C" role="tab" aria-selected="false">
+        Option C
+        <span class="tab-sub">AI chấm trước</span>
+      </button>
+    </div>
+
+    <div class="topbar-right">
+      <button id="btn-reset" class="btn btn-ghost" title="Đưa bài làm và toàn bộ trạng thái về ban đầu">
+        ↺ Đặt lại
+      </button>
+    </div>
+  </header>
+
+  <!-- Context Banner (Shared 70% Task Prompt) -->
+  <section class="context-bar">
+    <div class="context-inner">
+      <span class="context-tag">Bối cảnh</span>
+      <span>Bạn vừa viết xong bản nháp báo cáo và còn <strong>2 tiếng</strong> trước hạn. Hãy kiểm tra xem bài đã đạt các tiêu chí định tính trong rubric chưa, sửa chỗ cần thiết rồi quyết định nộp.</span>
+    </div>
+  </section>
+
+  <!-- Main Workspace: Left = Shared 70% Editor & Prompt | Right = Divergent 30% Mechanism -->
+  <main id="workspace-view" class="workspace">
+    <!-- LEFT COLUMN: 70% INVARIANT -->
+    <section class="left-pane">
+      <!-- Collapsible Assignment Prompt & Original Rubric -->
+      <details class="card prompt-card" open>
+        <summary class="card-header clickable">
+          <span>📋 Đề bài &amp; Rubric gốc của giảng viên</span>
+          <span class="toggle-hint">Thu gọn / Mở rộng</span>
+        </summary>
+        <div class="card-body">
+          <p class="prompt-text">
+            <strong>Yêu cầu:</strong> Dựa trên số liệu tháng 10 của ứng dụng học tập <em>StudyFlow</em> (tỷ lệ quay lại sau tuần 1 giảm từ 62% xuống 31%; khảo sát 120 sinh viên cho thấy 68% bỏ học vì bài đầu quá dài &gt;45 phút và 54% quên giờ học buổi tối), hãy viết báo cáo ngắn gồm 3 phần: <strong>(1) Hiện trạng &amp; Insight</strong>, <strong>(2) Dẫn chứng người dùng</strong>, <strong>(3) Đề xuất giữ chân người dùng</strong>.
+          </p>
+          <div class="rubric-list">
+            <div class="rubric-chip"><strong>TC1:</strong> Insight có chiều sâu <span>(4đ)</span></div>
+            <div class="rubric-chip"><strong>TC2:</strong> Dẫn chứng rõ ràng, cụ thể <span>(3đ)</span></div>
+            <div class="rubric-chip"><strong>TC3:</strong> Đề xuất khả thi, bám sát nguyên nhân <span>(3đ)</span></div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Shared Essay Editor with 3 Editable Sections -->
+      <div class="card editor-card">
+        <div class="card-header editor-header">
+          <div>
+            <h2>Bài làm của bạn (Bản nháp)</h2>
+            <p class="muted-small">Bạn có thể bấm trực tiếp vào từng đoạn bên dưới để chỉnh sửa.</p>
+          </div>
+          <div class="editor-actions">
+            <button id="btn-undo" class="btn btn-outline btn-sm" disabled>↶ Hoàn tác</button>
+            <span id="edit-status" class="edit-badge">Chưa chỉnh sửa</span>
+          </div>
+        </div>
+
+        <div class="card-body editor-sections">
+          <div class="essay-block" id="block-p1" data-section="p1">
+            <div class="block-label">
+              <span>Đoạn 1 · Hiện trạng &amp; Insight</span>
+              <span class="block-tag" id="tag-p1"></span>
+            </div>
+            <textarea id="input-p1" rows="3" aria-label="Đoạn 1: Hiện trạng và Insight"></textarea>
+          </div>
+
+          <div class="essay-block" id="block-p2" data-section="p2">
+            <div class="block-label">
+              <span>Đoạn 2 · Dẫn chứng người dùng</span>
+              <span class="block-tag" id="tag-p2"></span>
+            </div>
+            <textarea id="input-p2" rows="3" aria-label="Đoạn 2: Dẫn chứng người dùng"></textarea>
+          </div>
+
+          <div class="essay-block" id="block-p3" data-section="p3">
+            <div class="block-label">
+              <span>Đoạn 3 · Đề xuất hành động</span>
+              <span class="block-tag" id="tag-p3"></span>
+            </div>
+            <textarea id="input-p3" rows="3" aria-label="Đoạn 3: Đề xuất hành động"></textarea>
+          </div>
+        </div>
+
+        <div class="card-footer submit-bar">
+          <div class="submit-note" id="submit-helper-text">
+            Kiểm tra kỹ trước khi chốt nộp cho TA chấm.
+          </div>
+          <div class="submit-buttons">
+            <button id="btn-primary-submit" class="btn btn-primary">
+              Nộp bài
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT COLUMN: 30% DIVERGENT INTERACTION PANEL -->
+    <aside class="right-pane" id="right-pane">
+      <!-- Dynamically rendered per Option A / B / C -->
+    </aside>
+  </main>
+
+  <!-- SCREEN 3: SUBMISSION CONFIRMATION / RESULT VIEW -->
+  <section id="result-view" class="result-view hidden">
+    <div class="card result-card">
+      <div class="result-icon">✓</div>
+      <h2 id="result-title">Đã nộp bài thành công</h2>
+      <p id="result-subtitle" class="muted"></p>
+
+      <div class="result-summary" id="result-summary"></div>
+
+      <div class="result-preview">
+        <h3>Bản bài làm bạn vừa nộp</h3>
+        <div id="result-essay-preview" class="essay-readonly"></div>
+      </div>
+
+      <div class="result-actions">
+        <button id="btn-back-edit" class="btn btn-outline">← Quay lại chỉnh sửa</button>
+        <button id="btn-next-option" class="btn btn-primary">Chuyển sang Option tiếp theo →</button>
+        <button id="btn-result-reset" class="btn btn-ghost">↺ Đặt lại từ đầu</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
