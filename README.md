@@ -1,6 +1,6 @@
-# K5-Track1-Day17-NhatTam
+# K5-Track1-Day19-NhatTam
 
-Lab ngày 17 · Product Discovery: tìm và xác nhận pain point.
+Lab ngày 19 · Product Discovery: tìm và xác nhận pain point.
 Danh sách thành viên: xem [TEAM.md](TEAM.md).
 
 > Mọi nội dung dưới đây là **hypothesis**, chưa phải fact về user. Ba cuộc phỏng vấn trong lab chưa đủ để kết luận đã validated.
