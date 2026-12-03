@@ -32,7 +32,7 @@ Bằng chứng từ ngày 17:
 | Người làm gì | Tự đọc, tự chấm, tự sửa | Tự chấm trước, đối chiếu với AI, tự sửa | Xem rồi duyệt, sửa hoặc từ chối |
 | Mức tự trị của AI | Thấp | Trung bình | Cao |
 | Trade-off | Chủ động, nhưng tốn công và có thể tự chấm sai | Hiểu lỗi hơn, nhưng mất thời gian trả lời | Nhanh, nhưng dễ tin theo khi AI sai |
-| Link công khai | [cần điền] | [cần điền] | [cần điền] |
+| Link công khai | [Mở A](https://minhtama11qc-hash.github.io/K5-Track1-Day19-NhatTam/prototype/index.html#A) | [Mở B](https://minhtama11qc-hash.github.io/K5-Track1-Day19-NhatTam/prototype/index.html#B) | [Mở C](https://minhtama11qc-hash.github.io/K5-Track1-Day19-NhatTam/prototype/index.html#C) |
 
 Cả ba dùng chung người dùng, tình huống (còn 2 tiếng trước hạn), nhiệm vụ, và một bài mẫu có sẵn 3 lỗi (báo cáo giữ chân người dùng StudyFlow). Phản hồi AI ở B và C được soạn sẵn.
 
@@ -54,9 +54,9 @@ Cả ba dùng chung người dùng, tình huống (còn 2 tiếng trước hạn
 
 | Nội dung | Kết quả |
 |---|---|
-| Pattern / điểm đối lập | [cần điền sau test] |
-| Next Change (đúng một) | [cần điền sau test] |
-| Still Unproven | Rubric dễ hiểu hơn có làm điểm bài cao hơn so với rubric gốc không; [cần điền thêm sau test] |
+| Pattern / điểm đối lập | Cả hai tester cần một câu trả lời để so sánh. Cả hai xem gợi ý ở C trước khi áp dụng, nhưng có lúc không kiểm tra kỹ. Đối lập: chọn B và C; nhận xét khác nhau về checklist A |
+| Next Change (đúng một) | Ở Option C, thay nhãn "Khá chắc / Chưa chắc" bằng nguồn của từng số liệu trong gợi ý: "Có trong đề" kèm câu trích, hoặc "AI thêm, không có trong đề" |
+| Still Unproven | Rubric dễ hiểu hơn có làm điểm bài cao hơn so với rubric gốc không; hiện nguồn số liệu có khiến người dùng kiểm tra kỹ hơn không; người dùng cần mức hỗ trợ nào. Chỉ có 2 tester, dùng chung một bài nên kết quả có thể do thứ tự thử |
 
 **Bài học (từng thành viên tự viết):**
 

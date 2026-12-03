@@ -3,7 +3,7 @@
 > AI20K K5 · Track 1 · Ngày 19 · Tổng 240 phút trên lớp · Nhóm 2 người · Nộp bằng repo nhóm `K5-Track1-Day19-TênNhóm`
 > Hạn nộp: **23:59 ngày 3/12**
 
-**Tên nhóm:** ____________________  **Case nghiên cứu (giữ từ ngày 17):** ____________________
+**Tên nhóm:** NhatTam  **Case nghiên cứu (giữ từ ngày 17):** Case 1 — AI Tutor: Chấm nhanh bài nộp
 
 | Thành viên | Mã học viên | Option phụ trách | Tester (người đã phỏng vấn ở ngày 17) |
 |---|---|---|---|
@@ -131,7 +131,7 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 |---|---|---|---|
 | Người dựng | Commit bởi tài khoản chunhat; công cụ AI đã dùng (nếu có): ______ | Commit bởi tài khoản chunhat; công cụ AI đã dùng (nếu có): ______ | Commit bởi tài khoản chunhat; công cụ AI đã dùng (nếu có): ______ |
 | Công cụ (Figma / Framer / HTML / giấy / Wizard of Oz) | HTML | HTML, phản hồi AI soạn sẵn | HTML, phản hồi AI soạn sẵn |
-| Link prototype | [prototype/index.html](prototype/index.html), mở với `#A` (chưa có link công khai) | [prototype/index.html](prototype/index.html), mở với `#B` (chưa có link công khai) | [prototype/index.html](prototype/index.html), mở với `#C` (chưa có link công khai) |
+| Link prototype | [prototype/index.html](prototype/index.html), mở với `#A`; [Mở A](https://minhtama11qc-hash.github.io/K5-Track1-Day19-NhatTam/prototype/index.html#A) | [prototype/index.html](prototype/index.html), mở với `#B`; [Mở B](https://minhtama11qc-hash.github.io/K5-Track1-Day19-NhatTam/prototype/index.html#B) | [prototype/index.html](prototype/index.html), mở với `#C`; [Mở C](https://minhtama11qc-hash.github.io/K5-Track1-Day19-NhatTam/prototype/index.html#C) |
 
 **Build order**
 
@@ -195,6 +195,8 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 
 ### Prototype Feedback Note (mỗi thành viên 1 bản → `prototype-feedback-MãHọcViên.md`)
 
+Bản đã điền: [Tâm](prototype-feedback-2A202604097.md) · [Nhật](prototype-feedback-2A202603848.md)
+
 **Họ tên người phỏng vấn:** ____________ · **Tester / Bối cảnh:** ____________ · **Thứ tự đã thử:** ______
 
 | Tiêu điểm | Ghi chép hành vi thực tế (Fact-First) |
@@ -214,6 +216,8 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 4. **STILL UNPROVEN** (chưa đủ dữ liệu sau 1 người thử): ____________________
 
 ### Group Feedback Synthesis · 20 phút (→ `group-feedback-synthesis.md`)
+
+Bản đã điền: [group-feedback-synthesis.md](group-feedback-synthesis.md)
 
 | Nội dung | Feedback 1 (Tester TV1) | Feedback 2 (Tester TV2) | Pattern / Điểm đối lập |
 |---|---|---|---|
@@ -238,6 +242,8 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 ---
 
 ## AI Support Log (→ `ai-support-log.md`)
+
+Bản đã điền: [ai-support-log.md](ai-support-log.md)
 
 | Ai dùng | Công cụ | Mục đích | AI tạo ra gì | Nhóm đã sửa / bác bỏ gì |
 |---|---|---|---|---|

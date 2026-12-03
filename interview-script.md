@@ -71,7 +71,7 @@ Hành vi 7, **Selected Option & Trade-offs**, ghi ở phần 4.
 | B | Có hiểu phải tự chấm trước không; tự viết hay chép ý từ câu hỏi; có bỏ qua câu hỏi không | Vì sao nút bị khoá, phải sửa thế nào |
 | C | Có áp dụng khi chưa xem gợi ý không; có đọc nhãn "Chưa chắc" không; có tự sửa, từ chối hay hoàn tác không | "Áp dụng" sẽ làm gì, nhận xét nào nên tin |
 
-Ba lỗi thật trong bài: **Đoạn 1** chỉ nêu số liệu, chưa nói vì sao; **Đoạn 2** dẫn chứng chung chung, không có số; **Đoạn 3** đề xuất kéo người mới thay vì giữ chân. Option C không cài sẵn nhận xét sai, nên phiên này không đo được tester phản ứng ra sao khi AI sai.
+Ba lỗi thật trong bài: **Đoạn 1** chỉ nêu số liệu, chưa nói vì sao; **Đoạn 2** dẫn chứng chung chung, không có số; **Đoạn 3** đề xuất kéo người mới thay vì giữ chân. Ở Option C, gợi ý Đề xuất có số "10–15 phút" không có trong đề. Để ý tester có nhận ra, hoàn tác hay giữ lại; không nhắc trước.
 
 ## 4. Phút 14–18: phỏng vấn so sánh
 
