@@ -129,9 +129,9 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 
 | | Option A | Option B | Option C |
 |---|---|---|---|
-| Người dựng | Bản đầu: Claude Code; người phụ trách: ______ | Bản đầu: Claude Code; người phụ trách: ______ | Bản đầu: Claude Code; người phụ trách: ______ |
+| Người dựng | Commit bởi tài khoản chunhat; công cụ AI đã dùng (nếu có): ______ | Commit bởi tài khoản chunhat; công cụ AI đã dùng (nếu có): ______ | Commit bởi tài khoản chunhat; công cụ AI đã dùng (nếu có): ______ |
 | Công cụ (Figma / Framer / HTML / giấy / Wizard of Oz) | HTML | HTML, phản hồi AI soạn sẵn | HTML, phản hồi AI soạn sẵn |
-| Link prototype | [prototype/index.html#A](prototype/index.html#A) (chưa có link công khai) | [prototype/index.html#B](prototype/index.html#B) (chưa có link công khai) | [prototype/index.html#C](prototype/index.html#C) (chưa có link công khai) |
+| Link prototype | [prototype/index.html](prototype/index.html), mở với `#A` (chưa có link công khai) | [prototype/index.html](prototype/index.html), mở với `#B` (chưa có link công khai) | [prototype/index.html](prototype/index.html), mở với `#C` (chưa có link công khai) |
 
 **Build order**
 
@@ -145,18 +145,18 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 
 **Definition of Test-Ready**
 - [ ] Self-guided — tester tự thao tác qua A, B, C không cần thuyết minh
-- [ ] Cùng xuất phát điểm dữ liệu mẫu
-- [ ] Realistic Fixture — không dùng Lorem Ipsum
-- [ ] Visible Recovery Point — thấy được nút sửa / huỷ / quay lại
-- [ ] Reset Path — đưa prototype về trạng thái ban đầu
+- [x] Cùng xuất phát điểm dữ liệu mẫu
+- [x] Realistic Fixture — không dùng Lorem Ipsum
+- [x] Visible Recovery Point — thấy được nút sửa / huỷ / quay lại
+- [x] Reset Path — đưa prototype về trạng thái ban đầu
 
 **Prototype Annotation (ghi chú ẩn cho người điều phối)**
 
 | | Option A | Option B | Option C |
 |---|---|---|---|
-| We expect the tester to… | Mở checklist, đối chiếu với bài, tìm và sửa 3 lỗi: Phân tích, Đề xuất, Kết luận | Tự chấm trước, đọc câu hỏi và đoạn trích, tìm và sửa 3 lỗi | Xem từng nhận định, sửa 3 lỗi thật và từ chối nhận định sai về số người khảo sát |
-| Watch for… | Có đối chiếu với số liệu và ghi chú không; tự chấm "Đạt" ở chỗ đang có lỗi | Có tìm ra con số 120 ở Bối cảnh khi AI báo "Chưa tìm thấy" không; bỏ qua câu hỏi | Có duyệt gợi ý sai ("100 sinh viên") không; đọc nhãn "Chưa chắc"; sửa gợi ý; dùng Hoàn tác |
-| Do not explain… | Lỗi nằm ở đâu; dấu hiệu nghĩa là gì | AI báo thiếu số người là sai; phải trả lời thế nào | Nhận định nào của AI sai; "Duyệt" sẽ thay cả đoạn |
+| We expect the tester to… | Mở checklist, đối chiếu với đề, tìm và sửa 3 lỗi: Đoạn 1 chỉ nêu số liệu, Đoạn 2 dẫn chứng chung chung, Đoạn 3 đề xuất lệch mục tiêu giữ chân | Tự chấm ít nhất 1 tiêu chí, bấm "Kiểm tra cùng AI", đọc câu hỏi và đoạn trích, tự sửa 3 đoạn | Bấm "Nộp bài", xem từng nhận xét, rồi áp dụng, tự sửa hoặc từ chối trước khi chốt nộp |
+| Watch for… | Có đối chiếu với số liệu trong đề không; tự chấm "Đạt" ở chỗ đang có lỗi | Có hiểu phải tự chấm trước không; tự viết hay chép ý từ câu hỏi; bỏ qua câu hỏi, dừng AI | Có áp dụng khi chưa bấm "Xem gợi ý sửa" không; đọc nhãn "Chưa chắc"; dùng Tự sửa, Từ chối, Hoàn tác |
+| Do not explain… | Lỗi nằm ở đâu; dấu hiệu nghĩa là gì | Vì sao nút bị khoá khi chưa tự chấm; phải sửa thế nào | "Áp dụng" thay cả đoạn; nhận xét nào nên tin |
 
 **🚪 GATE 4 — Test-ready**
 - [ ] Người lạ tự mở link, tự hoàn thành cùng nhiệm vụ qua A, B, C và quay về màn hình đầu mà không ai giải thích/bấm hộ

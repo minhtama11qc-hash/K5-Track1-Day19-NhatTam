@@ -34,7 +34,7 @@ Bằng chứng từ ngày 17:
 | Trade-off | Chủ động, nhưng tốn công và có thể tự chấm sai | Hiểu lỗi hơn, nhưng mất thời gian trả lời | Nhanh, nhưng dễ tin theo khi AI sai |
 | Link công khai | [cần điền] | [cần điền] | [cần điền] |
 
-Cả ba dùng chung người dùng, tình huống (còn 2 tiếng trước hạn), nhiệm vụ, và một bài mẫu có sẵn 3 lỗi. Phản hồi AI ở B và C được soạn sẵn.
+Cả ba dùng chung người dùng, tình huống (còn 2 tiếng trước hạn), nhiệm vụ, và một bài mẫu có sẵn 3 lỗi (báo cáo giữ chân người dùng StudyFlow). Phản hồi AI ở B và C được soạn sẵn.
 
 - Thiết kế đầy đủ: [three-option-design-sheet.md](three-option-design-sheet.md)
 - Link và file prototype: [prototype-link.md](prototype-link.md)

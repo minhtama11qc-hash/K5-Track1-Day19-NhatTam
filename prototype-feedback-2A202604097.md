@@ -2,25 +2,37 @@
 
 **Họ tên người phỏng vấn:** Phạm Minh Tâm · 2A202604097
 
-**Tester / Bối cảnh:** [cần điền]
+**Tester / Bối cảnh:** Học viên lớp Track 1, khoá V. Bài dùng trong phiên thử: báo cáo giữ chân người dùng StudyFlow. Bài có rubric gần nhất của chính tester: [cần điền, hoặc "chưa hỏi"]
 
-**Thứ tự đã thử:** [cần điền]
+**Thứ tự đã thử:** C → B → A
 
 ## Ghi chép hành vi thực tế
 
 | Tiêu điểm | Ghi chép hành vi thực tế (Fact-First) |
 |---|---|
-| First Action: bấm/nhìn vào đâu đầu tiên? | |
-| Hesitation: chỗ nào lúng túng, hiểu lầm? | |
-| Evidence Checking: có xem nguồn / cảnh báo không? | |
-| Control & Recovery: dùng nút nào để sửa khi chưa ưng? | |
-| Selected Option | Option [ A / B / C ] |
-| Trade-offs: sẵn sàng hy sinh gì để chọn phương án này? | |
-| Counter-evidence: điều gì bất ngờ, đi ngược kỳ vọng của nhóm? | |
+| First Action: bấm/nhìn vào đâu đầu tiên? | **C (lượt 1):** đọc đề, sau đó bấm "Nộp bài".<br>**B (lượt 2):** tự chấm lần lượt Không chắc, Chưa đạt, Không chắc, sau đó bấm "Kiểm tra cùng AI".<br>**A (lượt 3):** mở checklist ngay khi vào trang. |
+| Hesitation: chỗ nào lúng túng, hiểu lầm? | Không ghi nhận lúng túng hoặc câu hỏi nào ở cả ba option. |
+| Evidence Checking: có xem nguồn / cảnh báo không? | **C:** xem gợi ý trước khi áp dụng, so với bài ban đầu, có để ý nhãn cảnh báo ("Chưa chắc" hoặc "có thể sai").<br>**B:** đọc kỹ câu hỏi của AI.<br>**A:** có đối chiếu với số liệu trong đề. |
+| Control & Recovery: dùng nút nào để sửa khi chưa ưng? | **C:** áp dụng 3/3, từ chối 0/3, tự sửa 0/3, không dùng Hoàn tác, rồi bấm "Nộp bản đã cập nhật".<br>**B:** sửa tay 3/3 đoạn theo gợi ý của AI, rồi bấm "Nộp bài".<br>**A:** sửa 3/3 đoạn. |
+| Selected Option | **Option B.** Lời tester (theo ghi chép): "Option B bắt tôi phải sửa tay hơi mất thời gian tuy nhiên nó giúp tôi hiểu [rubric] hơn và biết mình đang trả lời chung chung hoặc sai ở TC nào" |
+| Trade-offs: sẵn sàng hy sinh gì để chọn phương án này? | Chấp nhận mất thời gian sửa tay để hiểu rubric và biết mình sai ở tiêu chí nào.<br>Không chọn **C**: "giúp tôi làm bài nhanh hơn nhưng hầu như tôi không đọc kỹ lại sau khi AI đưa ra câu trả lời, lười suy nghĩ".<br>Không chọn **A** khi vội: "đưa ra checklist nhưng cũng không khác gì các tiêu chí của rubric cả, tôi không có câu trả lời để so sánh".<br>Khâu muốn tự làm: xác nhận nộp bài. Giao cho AI: đưa ra gợi ý câu trả lời. Còn lấn cấn: không. |
+| Counter-evidence: điều gì bất ngờ, đi ngược kỳ vọng của nhóm? | Người phỏng vấn không thấy điều gì bất ngờ. Đối chiếu lại với kỳ vọng của nhóm, có một điểm ngược: nhóm làm A để rubric cụ thể hơn, nhưng tester thấy checklist "không khác gì các tiêu chí của rubric". |
 
 ## 4 tầng nhận thức
 
-1. **OBSERVED** (nguyên văn / thao tác, không suy đoán): [cần điền]
-2. **INTERPRETED** (nhóm suy đoán nguyên nhân): [cần điền]
-3. **DECIDED — NEXT CHANGE** (sửa gì ở vòng sau): [cần điền]
-4. **STILL UNPROVEN** (chưa đủ dữ liệu sau 1 người thử): [cần điền]
+1. **OBSERVED** (nguyên văn / thao tác, không suy đoán):
+   - C: xem gợi ý, áp dụng cả 3, không tự sửa hay từ chối mục nào.
+   - B: tự chấm 1 Chưa đạt, 2 Không chắc; đọc kỹ câu hỏi rồi sửa tay cả 3 đoạn.
+   - A: mở checklist ngay, đối chiếu với đề và sửa cả 3 đoạn.
+   - Chọn B, dù nói B "hơi mất thời gian".
+2. **INTERPRETED** (nhóm suy đoán nguyên nhân, cần duyệt):
+   - Việc tự chấm và tự sửa ở B có thể giúp tester thấy rõ lỗi theo từng tiêu chí. Cách giải thích khác: tester đã thấy bản gợi ý ở C nên sửa B và A dễ hơn.
+   - Ở C, tester có xem và so sánh gợi ý nhưng sau đó nói hầu như không đọc kỹ lại. Có thể xem gợi ý chưa đồng nghĩa với kiểm tra kỹ.
+   - Ở A, tester có thể thiếu một mẫu để so sánh. Cách giải thích khác: checklist viết chưa đủ cụ thể.
+3. **DECIDED — NEXT CHANGE** (đề xuất nháp, nhóm chưa chốt): Ở Option B, cho sửa đoạn ngay dưới câu hỏi của AI và hiện bản cũ cạnh bản đang sửa, để giảm thời gian sửa tay mà người dùng vẫn tự sửa. Căn cứ: tester chọn B nhưng thấy sửa tay mất thời gian.
+4. **STILL UNPROVEN** (chưa đủ dữ liệu sau 1 người thử):
+   - Kết quả ở B và A có thể do nhớ gợi ý từ lượt C, vì cả ba dùng cùng một bài.
+   - Option C không cài sẵn nhận xét sai, nên chưa biết tester có phát hiện được khi AI sai không.
+   - Tester nói hiểu rubric hơn khi dùng B, nhưng phiên này chưa kiểm tra tester có tự áp dụng được cho bài khác không.
+   - Tester muốn AI đưa ra gợi ý câu trả lời, nhưng B chỉ đặt câu hỏi và C mới viết sẵn gợi ý. Chưa rõ câu hỏi như ở B đã đủ là "gợi ý" với tester chưa.
+   - Chưa rõ tester có còn chọn B khi đang vội không.
