@@ -18,7 +18,7 @@ Dựa trên hai phiên: [Feedback 1 (Tâm)](prototype-feedback-2A202604097.md), 
 
 ## Next Change (đúng một)
 
-- **Thay đổi:** Ở Option C, thay nhãn "Khá chắc / Chưa chắc" bằng nguồn của từng số liệu trong gợi ý: "Có trong đề" kèm câu trích, hoặc "AI thêm, không có trong đề".
+- **Thay đổi:** Ở Option C, thay nhãn "Khá chắc / Chưa chắc" bằng nguồn của từng số liệu trong gợi ý: "Có trong đề" kèm câu trích, hoặc "AI thêm, không có trong đề". Chọn ý này vì có dữ kiện từ cả hai phiên.
 - **Dữ kiện cụ thể từ 2 phiên dẫn đến quyết định này:**
   - Feedback 1: để ý nhãn cảnh báo, nhưng vẫn áp dụng 3/3, không hoàn tác, và nói hầu như không đọc kỹ lại.
   - Feedback 2: "Nó ghi chắc rồi thì mình tin luôn, đâu có thời gian soi lại."; sau đó hoàn tác gợi ý có số "10–15 phút": "Đề đâu có số đó, sợ thầy cô nghĩ mình bịa."
@@ -26,6 +26,7 @@ Dựa trên hai phiên: [Feedback 1 (Tâm)](prototype-feedback-2A202604097.md), 
 ## Still Unproven
 
 - Hiện nguồn từng số liệu có khiến người dùng kiểm tra gợi ý kỹ hơn không.
+- Các đề xuất chưa chọn: sửa tại chỗ và so bản cũ ở B (Tâm); tách nút khỏi "Nộp bài", hiện dấu hiệu 1đ–2đ–3đ, kiểm tra lại sau khi sửa (Nhật).
 - Người dùng nên được hỗ trợ ở mức nào: hai tester chọn khác nhau (B và C), và cả hai đều muốn có gợi ý để so sánh.
 - Kết quả có thể do thứ tự: ba option dùng cùng một bài nên tester đã biết lỗi từ lượt trước. B luôn được thử ở giữa.
 - Rubric dễ hiểu hơn có làm điểm bài cao hơn so với rubric gốc không, và bài sửa theo AI có được TA chấm cao hơn không.

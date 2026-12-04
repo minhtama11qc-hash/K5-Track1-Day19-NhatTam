@@ -31,6 +31,7 @@
    - Mô tả dấu hiệu cụ thể 1đ–2đ–3đ ở A có giá trị rất cao trong việc giúp user tự nhận diện lỗi trước khi sửa.
 3. **DECIDED — NEXT CHANGE** (đề xuất từ phiên này, sẽ chốt chung với Tâm ở `group-feedback-synthesis.md`):
    - Tách nút kích hoạt kiểm tra khỏi nút "Nộp bài" (tránh sợ nộp nhầm), hiển thị rõ mức dấu hiệu cụ thể (1đ–2đ–3đ) đi kèm gợi ý, thay nhãn "Khá chắc" bằng trích dẫn cụ thể để user vẫn kiểm tra, và thêm bước **kiểm tra lại sau khi sửa** (cập nhật trạng thái/câu hỏi sau khi user đã sửa bài).
+   - **Next Change chung của nhóm (chọn từ các đề xuất):** Ở Option C, thay nhãn "Khá chắc / Chưa chắc" bằng nguồn của từng số liệu trong gợi ý: "Có trong đề" kèm câu trích, hoặc "AI thêm, không có trong đề".
 4. **STILL UNPROVEN** (chưa đủ dữ liệu sau 1 người thử):
    - Thứ tự thử A → B → C khiến user đã biết lỗi từ A trước khi sang B và C; chưa biết nếu thử B hoặc C trước thì hành vi tự chấm ở B và mức độ tin AI ở C sẽ khác thế nào.
    - Chưa biết bản bài sau khi user sửa theo Option C có thực sự tăng điểm khi TA chấm thật hay không, và liệu việc gộp dấu hiệu A + gợi ý C có khiến user lệ thuộc vào bản viết lại của AI không.

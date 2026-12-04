@@ -20,9 +20,9 @@
 - **Ẩn số then chốt chưa được chứng minh:** Học viên cần mức hỗ trợ nào (rubric cụ thể, AI hỏi cùng, hay AI chấm trước) để tìm đúng chỗ chưa đạt và tự sửa được? Chưa kiểm tra ở buổi này (để vào Still Unproven): rubric dễ hiểu hơn có làm điểm bài cao hơn so với rubric gốc không.
 
 **🚪 GATE 1 — Evidence Continuity**
-- [ ] Phát biểu đủ 5 thành tố
-- [ ] Có ≥ 1 bằng chứng từ Insight Summary ngày 17
-- [ ] Có 1 ẩn số cần buổi thử hôm nay trả lời
+- [x] Phát biểu đủ 5 thành tố
+- [x] Có ≥ 1 bằng chứng từ Insight Summary ngày 17
+- [x] Có 1 ẩn số cần buổi thử hôm nay trả lời
 
 
 ---
@@ -69,8 +69,8 @@
 - Option A khác Option C ở chỗ: A để người tự tìm lỗi và tự sửa; C để AI tìm lỗi và đề xuất bản sửa, người duyệt hoặc từ chối.
 
 **🚪 GATE 2 — Meaningful Options**
-- [ ] Cùng người dùng, cùng nhiệm vụ, cùng đích đến
-- [ ] 3 cơ chế / 3 cách phân chia việc và quyền giữa Người – AI khác rõ rệt
+- [x] Cùng người dùng, cùng nhiệm vụ, cùng đích đến
+- [x] 3 cơ chế / 3 cách phân chia việc và quyền giữa Người – AI khác rõ rệt
 
 
 ---
@@ -96,9 +96,9 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 - Dữ liệu cá nhân nào nạp vào mô hình? Người dùng có nút rút quyền / xoá lịch sử không? Không nạp dữ liệu cá nhân: chỉ dùng bài mẫu và phản hồi AI soạn sẵn, không gọi mô hình thật. Có nút "Đặt lại" để xoá thao tác. Nếu làm sản phẩm thật, bài làm là dữ liệu cá nhân, cần xin đồng ý và có nút xoá.
 
 **🚪 GATE 3 — Human Control**
-- [ ] Cả 3 option chỉ rõ ranh giới người làm gì, AI làm gì
-- [ ] Mức tự trị cân xứng với hậu quả khi AI sai
-- [ ] Luôn có ≥ 1 đường trực quan để kiểm soát, sửa hoặc khôi phục
+- [x] Cả 3 option chỉ rõ ranh giới người làm gì, AI làm gì
+- [x] Mức tự trị cân xứng với hậu quả khi AI sai
+- [x] Luôn có ≥ 1 đường trực quan để kiểm soát, sửa hoặc khôi phục
 
 
 ---

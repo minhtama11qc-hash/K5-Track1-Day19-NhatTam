@@ -37,9 +37,9 @@
 - **Ẩn số then chốt chưa được chứng minh:** Học viên cần mức hỗ trợ nào (rubric cụ thể, AI hỏi cùng, hay AI chấm trước) để tìm đúng chỗ chưa đạt và tự sửa được? Chưa kiểm tra ở buổi này (để vào Still Unproven): rubric dễ hiểu hơn có làm điểm bài cao hơn so với rubric gốc không.
 
 **🚪 GATE 1 — Evidence Continuity**
-- [ ] Phát biểu đủ 5 thành tố
-- [ ] Có ≥ 1 bằng chứng từ Insight Summary ngày 17
-- [ ] Có 1 ẩn số cần buổi thử hôm nay trả lời
+- [x] Phát biểu đủ 5 thành tố
+- [x] Có ≥ 1 bằng chứng từ Insight Summary ngày 17
+- [x] Có 1 ẩn số cần buổi thử hôm nay trả lời
 
 🚩 Tránh: tự nghĩ vấn đề mới không liên quan ngày 17; coi Insight Summary là bài toán đã chứng minh.
 
@@ -87,8 +87,8 @@
 - Option A khác Option C ở chỗ: A để người tự tìm lỗi và tự sửa; C để AI tìm lỗi và đề xuất bản sửa, người duyệt hoặc từ chối.
 
 **🚪 GATE 2 — Meaningful Options**
-- [ ] Cùng người dùng, cùng nhiệm vụ, cùng đích đến
-- [ ] 3 cơ chế / 3 cách phân chia việc và quyền giữa Người – AI khác rõ rệt
+- [x] Cùng người dùng, cùng nhiệm vụ, cùng đích đến
+- [x] 3 cơ chế / 3 cách phân chia việc và quyền giữa Người – AI khác rõ rệt
 
 🚩 Tránh: một ý tưởng vẽ lại 3 màu, đổi vị trí nút, đổi tiêu đề.
 
@@ -115,9 +115,9 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 - Dữ liệu cá nhân nào nạp vào mô hình? Người dùng có nút rút quyền / xoá lịch sử không? Không nạp dữ liệu cá nhân: chỉ dùng bài mẫu và phản hồi AI soạn sẵn, không gọi mô hình thật. Có nút "Đặt lại" để xoá thao tác. Nếu làm sản phẩm thật, bài làm là dữ liệu cá nhân, cần xin đồng ý và có nút xoá.
 
 **🚪 GATE 3 — Human Control**
-- [ ] Cả 3 option chỉ rõ ranh giới người làm gì, AI làm gì
-- [ ] Mức tự trị cân xứng với hậu quả khi AI sai
-- [ ] Luôn có ≥ 1 đường trực quan để kiểm soát, sửa hoặc khôi phục
+- [x] Cả 3 option chỉ rõ ranh giới người làm gì, AI làm gì
+- [x] Mức tự trị cân xứng với hậu quả khi AI sai
+- [x] Luôn có ≥ 1 đường trực quan để kiểm soát, sửa hoặc khôi phục
 
 🚩 Tránh: AI tự thực thi việc quan trọng, không nút dừng, không sửa được, không quay lại được.
 
@@ -138,8 +138,8 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 | Mốc | Ai làm | Việc | Xong |
 |---|---|---|---|
 | 0–10' | Cả nhóm | Chốt màn hình bối cảnh chung, data fixture, nhiệm vụ chung | [ ] |
-| 10–55' | Cá nhân, cùng làm C | TV1 dựng A · TV2 dựng B · cả hai dựng C (dùng chung linh kiện & dữ liệu) | [ ] |
-| 55–65' | Cá nhân | Thêm Edit, Undo, Evidence, cảnh báo độ bất định | [ ] |
+| 10–55' | Chu Văn Nhật | Nhật dựng A, B, C (dùng chung linh kiện & dữ liệu) | [ ] |
+| 55–65' | Chu Văn Nhật | Thêm Edit, Undo, Evidence, cảnh báo độ bất định | [ ] |
 | 65–75' | Kiểm tra chéo | TV1 thử B · TV2 thử A · cả hai thử C | [ ] |
 | 75–80' | Cả nhóm | Chốt thứ tự luân phiên A/B/C, link công khai, nút reset | [ ] |
 
@@ -232,10 +232,10 @@ Bản đã điền: [group-feedback-synthesis.md](group-feedback-synthesis.md)
 - **Still Unproven sau 2 phiên:** ____________________
 
 **🚪 GATE 5 — Learning, Not Praise**
-- [ ] 2 Feedback Notes độc lập (mỗi thành viên 1 bản)
-- [ ] Chỉ ra quy luật lặp lại hoặc mâu thuẫn giữa 2 người
-- [ ] Chốt 1 Next Change cụ thể
-- [ ] Nêu 1 ẩn số Still Unproven
+- [x] 2 Feedback Notes độc lập (mỗi thành viên 1 bản)
+- [x] Chỉ ra quy luật lặp lại hoặc mâu thuẫn giữa 2 người
+- [x] Chốt 1 Next Change cụ thể
+- [x] Nêu 1 ẩn số Still Unproven
 
 🚩 Tránh: chỉ đếm phiếu "2 người chọn B" mà không giải thích hành vi; tuyên bố giải pháp đã thành công, sẵn sàng ra thị trường.
 

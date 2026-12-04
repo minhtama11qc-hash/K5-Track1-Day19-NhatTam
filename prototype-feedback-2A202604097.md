@@ -2,7 +2,7 @@
 
 **Họ tên người phỏng vấn:** Phạm Minh Tâm · 2A202604097
 
-**Tester / Bối cảnh:** PV1 (người đã phỏng vấn ở Ngày 17). Học viên lớp Track 1, khoá V. Bài dùng trong phiên thử: báo cáo giữ chân người dùng StudyFlow. Bài có rubric gần nhất của chính tester: [cần điền, hoặc "chưa hỏi"]
+**Tester / Bối cảnh:** PV1 (người đã phỏng vấn ở Ngày 17). Bài dùng trong phiên thử: báo cáo giữ chân người dùng StudyFlow. 
 
 **Thứ tự đã thử:** C → B → A
 
@@ -30,6 +30,7 @@
    - Ở C, tester có xem và so sánh gợi ý nhưng sau đó nói hầu như không đọc kỹ lại. Có thể xem gợi ý chưa đồng nghĩa với kiểm tra kỹ.
    - Ở A, tester có thể thiếu một mẫu để so sánh. Cách giải thích khác: checklist viết chưa đủ cụ thể.
 3. **DECIDED — NEXT CHANGE** (đề xuất nháp, nhóm chưa chốt): Ở Option B, cho sửa đoạn ngay dưới câu hỏi của AI và hiện bản cũ cạnh bản đang sửa, để giảm thời gian sửa tay mà người dùng vẫn tự sửa. Căn cứ: tester chọn B nhưng thấy sửa tay mất thời gian.
+   - **Next Change chung của nhóm (chọn từ các đề xuất):** Ở Option C, thay nhãn "Khá chắc / Chưa chắc" bằng nguồn của từng số liệu trong gợi ý: "Có trong đề" kèm câu trích, hoặc "AI thêm, không có trong đề".
 4. **STILL UNPROVEN** (chưa đủ dữ liệu sau 1 người thử):
    - Kết quả ở B và A có thể do nhớ gợi ý từ lượt C, vì cả ba dùng cùng một bài.
    - Gợi ý Đề xuất ở C có số "10–15 phút" không có trong đề. Tester áp dụng cả 3 gợi ý và không hoàn tác; chưa rõ tester không nhận ra số này hay nhận ra mà vẫn chấp nhận.

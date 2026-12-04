@@ -55,12 +55,12 @@ Cả ba dùng chung người dùng, tình huống (còn 2 tiếng trước hạn
 | Nội dung | Kết quả |
 |---|---|
 | Pattern / điểm đối lập | Cả hai tester cần một câu trả lời để so sánh. Cả hai xem gợi ý ở C trước khi áp dụng, nhưng có lúc không kiểm tra kỹ. Đối lập: chọn B và C; nhận xét khác nhau về checklist A |
-| Next Change (đúng một) | Ở Option C, thay nhãn "Khá chắc / Chưa chắc" bằng nguồn của từng số liệu trong gợi ý: "Có trong đề" kèm câu trích, hoặc "AI thêm, không có trong đề" |
+| Next Change (đúng một) | Ở Option C, thay nhãn "Khá chắc / Chưa chắc" bằng nguồn của từng số liệu trong gợi ý: "Có trong đề" kèm câu trích, hoặc "AI thêm, không có trong đề". |
 | Still Unproven | Rubric dễ hiểu hơn có làm điểm bài cao hơn so với rubric gốc không; hiện nguồn số liệu có khiến người dùng kiểm tra kỹ hơn không; người dùng cần mức hỗ trợ nào. Chỉ có 2 tester, dùng chung một bài nên kết quả có thể do thứ tự thử |
 
 **Bài học (từng thành viên tự viết):**
 
-- Phạm Minh Tâm: Trước buổi thử, mình nghĩ PV1 sẽ chọn C vì có AI làm vừa đúng vừa nhanh. Mình hơi bất ngờ khi PV1 chọn B: theo mình, B bắt PV1 phải động não và làm lại dựa trên gợi ý và dẫn chứng chi tiết, còn C đưa luôn kết quả mẫu nên PV1 lười suy nghĩ và mặc định AI luôn đúng. Mình cũng từng như vậy: câu trả lời của AI dài và chi tiết hơn suy nghĩ của mình, nên mình thấy người dùng dễ tin, có thể check lại nhưng không kỹ. Nếu làm lại, mình sẽ đổi đề bài ở mỗi option để người dùng không biết trước đáp án và đánh giá thật hơn.
+- Phạm Minh Tâm: Trước buổi thử, mình nghĩ PV1 sẽ chọn C vì có AI làm vừa đúng vừa nhanh. Mình hơi bất ngờ khi PV1 chọn B: theo mình, B bắt PV1 phải động não và làm lại dựa trên gợi ý và dẫn chứng chi tiết, còn C đưa luôn kết quả mẫu nên PV1 lười suy nghĩ và mặc định AI luôn đúng. Mình cũng từng như vậy: câu trả lời của AI dài và chi tiết hơn suy nghĩ của mình, nên mình thấy người dùng dễ tin, có thể check lại nhưng không kỹ. Nếu làm lại, mình sẽ đổi đề bài ở mỗi option, hoặc cho mỗi người dùng chỉ thử một option để người dùng không biết trước đáp án và đánh giá thật hơn.
 - Chu Văn Nhật: Quan sát người làm khác với dự đoán, và khi sửa bài xong cần có phản hồi lại.
 
 ## 6. AI Support Log
