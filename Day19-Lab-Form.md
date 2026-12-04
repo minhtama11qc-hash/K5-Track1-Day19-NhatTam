@@ -144,7 +144,7 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 | 75–80' | Cả nhóm | Chốt thứ tự luân phiên A/B/C, link công khai, nút reset | [ ] |
 
 **Definition of Test-Ready**
-- [ ] Self-guided — tester tự thao tác qua A, B, C không cần thuyết minh
+- [x] Self-guided — tester tự thao tác qua A, B, C không cần thuyết minh
 - [x] Cùng xuất phát điểm dữ liệu mẫu
 - [x] Realistic Fixture — không dùng Lorem Ipsum
 - [x] Visible Recovery Point — thấy được nút sửa / huỷ / quay lại
@@ -159,7 +159,7 @@ Chỉ rà soát **điểm tương tác then chốt (critical interaction)**: h�
 | Do not explain… | Lỗi nằm ở đâu; dấu hiệu nghĩa là gì | Vì sao nút bị khoá khi chưa tự chấm; phải sửa thế nào | "Áp dụng" thay cả đoạn; nhận xét nào nên tin |
 
 **🚪 GATE 4 — Test-ready**
-- [ ] Người lạ tự mở link, tự hoàn thành cùng nhiệm vụ qua A, B, C và quay về màn hình đầu mà không ai giải thích/bấm hộ
+- [x] Người lạ tự mở link, tự hoàn thành cùng nhiệm vụ qua A, B, C và quay về màn hình đầu mà không ai giải thích/bấm hộ
 
 🚩 Tránh: tester không biết bắt đầu từ đâu; một option được làm đẹp lấn át hai option kia.
 
