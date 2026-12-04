@@ -7,8 +7,8 @@
 
 | Thành viên | Mã học viên | Option phụ trách | Tester (người đã phỏng vấn ở ngày 17) |
 |---|---|---|---|
-| TV1: Phạm Minh Tâm | 2A202604097 | A, cùng làm C | |
-| TV2: Chu Văn Nhật | 2A202603848 | B, cùng làm C | |
+| TV1: Phạm Minh Tâm | 2A202604097 | B, C | PV1 |
+| TV2: Chu Văn Nhật | 2A202603848 | A, B | P1 |
 
 ### Checklist tài liệu đầu vào từ ngày 17 (mở sẵn trước Chặng 1)
 - [ ] Insight Summary ngày 17 (1–3 insight + bằng chứng nguyên văn + kết luận + ẩn số còn lại)

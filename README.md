@@ -43,7 +43,7 @@ Cả ba dùng chung người dùng, tình huống (còn 2 tiếng trước hạn
 
 | Thành viên | Mã học viên | Option phụ trách | Đóng góp (tự viết) |
 |---|---|---|---|
-| Phạm Minh Tâm | 2A202604097 | [cần điền] | [cần điền] |
+| Phạm Minh Tâm | 2A202604097 | B, C | Cùng Nhật chốt giả thuyết và 3 Option A / B / C; trực tiếp dẫn dắt kiểm thử trọn bộ C → B → A với PV1 và hoàn thiện phiếu `prototype-feedback-2A202604097.md`. |
 | Chu Văn Nhật | 2A202603848 | A, B | Cùng Tâm chốt giả thuyết và 3 Option A / B / C; trực tiếp dẫn dắt kiểm thử trọn bộ A → B → C với P1 và hoàn thiện phiếu `prototype-feedback-2A202603848.md`. |
 
 ## 5. Dữ liệu kiểm thử & bài học

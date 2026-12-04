@@ -2,7 +2,7 @@
 
 **Họ tên người phỏng vấn:** Phạm Minh Tâm · 2A202604097
 
-**Tester / Bối cảnh:** Học viên lớp Track 1, khoá V. Bài dùng trong phiên thử: báo cáo giữ chân người dùng StudyFlow. Bài có rubric gần nhất của chính tester: [cần điền, hoặc "chưa hỏi"]
+**Tester / Bối cảnh:** PV1 (người đã phỏng vấn ở Ngày 17). Học viên lớp Track 1, khoá V. Bài dùng trong phiên thử: báo cáo giữ chân người dùng StudyFlow. Bài có rubric gần nhất của chính tester: [cần điền, hoặc "chưa hỏi"]
 
 **Thứ tự đã thử:** C → B → A
 
