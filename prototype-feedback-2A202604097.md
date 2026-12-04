@@ -16,7 +16,7 @@
 | Control & Recovery: dùng nút nào để sửa khi chưa ưng? | **C:** áp dụng 3/3, từ chối 0/3, tự sửa 0/3, không dùng Hoàn tác, rồi bấm "Nộp bản đã cập nhật".<br>**B:** sửa tay 3/3 đoạn theo gợi ý của AI, rồi bấm "Nộp bài".<br>**A:** sửa 3/3 đoạn. |
 | Selected Option | **Option B.** Lời tester (theo ghi chép): "Option B bắt tôi phải sửa tay hơi mất thời gian tuy nhiên nó giúp tôi hiểu [rubric] hơn và biết mình đang trả lời chung chung hoặc sai ở TC nào" |
 | Trade-offs: sẵn sàng hy sinh gì để chọn phương án này? | Chấp nhận mất thời gian sửa tay để hiểu rubric và biết mình sai ở tiêu chí nào.<br>Không chọn **C**: "giúp tôi làm bài nhanh hơn nhưng hầu như tôi không đọc kỹ lại sau khi AI đưa ra câu trả lời, lười suy nghĩ".<br>Không chọn **A** khi vội: "đưa ra checklist nhưng cũng không khác gì các tiêu chí của rubric cả, tôi không có câu trả lời để so sánh".<br>Khâu muốn tự làm: xác nhận nộp bài. Giao cho AI: đưa ra gợi ý câu trả lời. Còn lấn cấn: không. |
-| Counter-evidence: điều gì bất ngờ, đi ngược kỳ vọng của nhóm? | Người phỏng vấn không thấy điều gì bất ngờ. Đối chiếu lại với kỳ vọng của nhóm, có một điểm ngược: nhóm làm A để rubric cụ thể hơn, nhưng tester thấy checklist "không khác gì các tiêu chí của rubric". |
+| Counter-evidence: điều gì bất ngờ, đi ngược kỳ vọng của nhóm? | Người phỏng vấn nghĩ PV1 sẽ chọn C, nên hơi bất ngờ khi PV1 chọn B (bổ sung sau phiên, khi viết bài học). Đối chiếu lại với kỳ vọng của nhóm, có thêm một điểm ngược: nhóm làm A để rubric cụ thể hơn, nhưng tester thấy checklist "không khác gì các tiêu chí của rubric". |
 
 ## 4 tầng nhận thức
 

@@ -60,7 +60,7 @@ Cả ba dùng chung người dùng, tình huống (còn 2 tiếng trước hạn
 
 **Bài học (từng thành viên tự viết):**
 
-- Phạm Minh Tâm: [cần điền]
+- Phạm Minh Tâm: Trước buổi thử, mình nghĩ PV1 sẽ chọn C vì có AI làm vừa đúng vừa nhanh. Mình hơi bất ngờ khi PV1 chọn B: theo mình, B bắt PV1 phải động não và làm lại dựa trên gợi ý và dẫn chứng chi tiết, còn C đưa luôn kết quả mẫu nên PV1 lười suy nghĩ và mặc định AI luôn đúng. Mình cũng từng như vậy: câu trả lời của AI dài và chi tiết hơn suy nghĩ của mình, nên mình thấy người dùng dễ tin, có thể check lại nhưng không kỹ. Nếu làm lại, mình sẽ đổi đề bài ở mỗi option để người dùng không biết trước đáp án và đánh giá thật hơn.
 - Chu Văn Nhật: Quan sát người làm khác với dự đoán, và khi sửa bài xong cần có phản hồi lại.
 
 ## 6. AI Support Log
